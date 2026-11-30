@@ -21,9 +21,9 @@ title: 播客知识库
 ## 🔗 已建立关联（最新 12 条 / 共 66 条）
 
 - 020_42章经_佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排 ↔ 001_42章经_AI 发展了 4 年，把应用发展没了？｜AI 年中复盘
-- 020_42章经_佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排 ↔ 014_42章经_一个 Personal Agent 创业者的思考｜对谈 Ambi 创始人子皓
 - 020_42章经_佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排 ↔ 004_苔藓之火_办公Agent大战：为什么大厂做不出好AI产品？- 马克汤
-- 020_42章经_佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排 ↔ 012_INDIGO TALK_当软件像牛奶一样便宜，我们还要交付什么？
+- 020_42章经_佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排 ↔ 014_42章经_一个 Personal Agent 创业者的思考｜对谈 Ambi 创始人子皓
+- 020_42章经_佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排 ↔ 016_What's Next｜科技早知道_通用 AI 助手走向大众，垂直 Agent 的机遇藏在哪里？｜对话小影科技韩晟 S10E35
 - 019_十字路口Crossing_对话 MiniMax 闫俊杰：M3、10X 计划、10T 模型、和智能的终局 ↔ 012_INDIGO TALK_当软件像牛奶一样便宜，我们还要交付什么？
 - 019_十字路口Crossing_对话 MiniMax 闫俊杰：M3、10X 计划、10T 模型、和智能的终局 ↔ 013_Matt Pocock (YouTube 直播对谈)_LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX
 - 019_十字路口Crossing_对话 MiniMax 闫俊杰：M3、10X 计划、10T 模型、和智能的终局 ↔ 008_苔藓之火_谁在制造Anthropic、OpenAI？两万份简历读后感
